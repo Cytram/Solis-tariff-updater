@@ -1,0 +1,182 @@
+{
+  "stationId": "1298491919450396095",
+  "enableEpSettingModes": [
+    "manual"
+  ],
+  "importPriceConf": {
+    "epSettingMode": "manual",
+    "epSourceType": "market",
+    "billingUnit": "DKK",
+    "fixBillingUnit": "",
+    "touBillingUnit": "",
+    "marketBillingUnit": "",
+    "flatpeakBillingUnit": "",
+    "type": "tou",
+    "rulesTypeParam": {
+      "dynProviderCode": "2",
+      "dynRegionCode": "DK1",
+      "dynPostCode": "",
+      "dynProductCode": "",
+      "dynUnit": "DKK",
+      "dynType": "tou"
+    },
+    "groups": [
+      {
+        "rulesPriceBaseUnit": "kWh",
+        "dateRules": [
+          {
+            "startDate": "01-01",
+            "endDate": "12-23",
+            "activeDay": "All",
+            "dayRules": [
+              {
+                "startDaytime": "00:00:00",
+                "endDaytime": "00:00:00",
+                "priceRules": [
+                  {
+                    "price": 0,
+                    "priceTop": 0,
+                    "priceOffset1": 0,
+                    "priceOffset2": 0.19,
+                    "priceCoefficient1": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "startDate": "12-24",
+            "endDate": "12-25",
+            "activeDay": "All",
+            "dayRules": [
+              {
+                "startDaytime": "00:00:00",
+                "endDaytime": "06:00:00",
+                "priceRules": [
+                  {
+                    "price": 0,
+                    "priceTop": 0,
+                    "priceOffset1": 0,
+                    "priceOffset2": 0.19,
+                    "priceCoefficient1": 1
+                  }
+                ]
+              },
+              {
+                "startDaytime": "06:00:00",
+                "endDaytime": "17:00:00",
+                "priceRules": [
+                  {
+                    "price": 0,
+                    "priceTop": 0,
+                    "priceOffset1": 0,
+                    "priceOffset2": 0.4649,
+                    "priceCoefficient1": 1
+                  }
+                ]
+              },
+              {
+                "startDaytime": "21:00:00",
+                "endDaytime": "00:00:00",
+                "priceRules": [
+                  {
+                    "price": 0,
+                    "priceTop": 0,
+                    "priceOffset1": 0,
+                    "priceOffset2": 0.3,
+                    "priceCoefficient1": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "startDate": "12-26",
+            "endDate": "12-31",
+            "activeDay": "All",
+            "dayRules": [
+              {
+                "startDaytime": "00:00:00",
+                "endDaytime": "00:00:00",
+                "priceRules": [
+                  {
+                    "price": 0,
+                    "priceTop": 0,
+                    "priceOffset1": 0,
+                    "priceOffset2": 0.19,
+                    "priceCoefficient1": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "fixGroups": [],
+    "touGroups": [],
+    "dynamicFixGroups": [],
+    "dynamicTouGroups": []
+  },
+  "exportPriceConf": {
+    "epSettingMode": "manual",
+    "epSourceType": "market",
+    "billingUnit": "DKK",
+    "fixBillingUnit": "",
+    "touBillingUnit": "",
+    "marketBillingUnit": "",
+    "flatpeakBillingUnit": "",
+    "type": "fix",
+    "rulesTypeParam": {
+      "dynProviderCode": "2",
+      "dynRegionCode": "DK1",
+      "dynPostCode": "",
+      "dynProductCode": "",
+      "dynUnit": "DKK",
+      "dynType": "fix"
+    },
+    "groups": [
+      {
+        "rulesPriceBaseUnit": "kWh",
+        "dateRules": [
+          {
+            "startDate": "01-01",
+            "endDate": "12-31",
+            "activeDay": "All",
+            "dayRules": [
+              {
+                "startDaytime": "00:00:00",
+                "endDaytime": "00:00:00",
+                "priceRules": [
+                  {
+                    "price": 0,
+                    "priceTop": 0,
+                    "priceOffset1": 0,
+                    "priceOffset2": -0.03,
+                    "priceCoefficient1": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "fixGroups": [],
+    "touGroups": [],
+    "dynamicFixGroups": [],
+    "dynamicTouGroups": []
+  },
+  "defaultEpSettingMode": "manual",
+  "defaultEpSourceType": "fix",
+  "enableEpSourceTypes": [
+    "market",
+    "fix",
+    "tou"
+  ],
+  "maxDateTimeItemLimit": 6,
+  "maxMonthDayItemLimit": 12,
+  "localTime": 1766869902586,
+  "localTimeZone": 1,
+  "language": "2"
+}
